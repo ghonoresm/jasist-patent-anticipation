@@ -1,0 +1,13 @@
+﻿term,coef,se,z,p_normal,n_obs,n_clusters,domain,outcome,sample
+lag_years,0.00058743,0.00019980,2.94016231,0.00328040,177374,29,biotech,delta_filing_minus_delta_granted,"common sample, filing-year FE"
+lag_years,-0.00051595,0.00022715,-2.27136390,0.02312496,177374,29,biotech,delta_granted,"common sample, filing-year FE"
+lag_years,0.00007148,0.00030811,0.23200331,0.81653544,177374,29,biotech,delta_filing,"common sample, filing-year FE"
+lag_years,0.00073766,0.00016159,4.56491157,0.00000500,431704,29,green,delta_filing_minus_delta_granted,"common sample, filing-year FE"
+lag_years,0.00072553,0.00013617,5.32801001,0.00000010,431704,29,green,delta_granted,"common sample, filing-year FE"
+lag_years,0.00146319,0.00026752,5.46941594,0.00000005,431704,29,green,delta_filing,"common sample, filing-year FE"
+lag_years,0.00051640,0.00013462,3.83587662,0.00012512,648224,29,ket,delta_filing_minus_delta_granted,"common sample, filing-year FE"
+lag_years,-0.00023038,0.00008924,-2.58150514,0.00983705,648224,29,ket,delta_granted,"common sample, filing-year FE"
+lag_years,0.00028602,0.00008546,3.34694349,0.00081708,648224,29,ket,delta_filing,"common sample, filing-year FE"
+lag_years,0.00008978,0.00029724,0.30205755,0.76260819,178519,29,biotech,delta_filing,"full filing sample, filing-year FE"
+lag_years,0.00140719,0.00025605,5.49566347,0.00000004,433696,29,green,delta_filing,"full filing sample, filing-year FE"
+lag_years,0.00026928,0.00008227,3.27330838,0.00106296,650016,29,ket,delta_filing,"full filing sample, filing-year FE"

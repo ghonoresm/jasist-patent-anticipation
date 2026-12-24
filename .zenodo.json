@@ -1,0 +1,16 @@
+{
+  "title": "jasist-patent-anticipation: Replication code for measuring patent anticipation",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Scripts, aggregated results and a figure launcher for the article \"Measuring Patent Anticipation: Filing and Grant Clocks, Technology Mix, and Bidirectional Semantic Novelty\" (Pinto and Honores-Marín, Journal of the Association for Information Science and Technology). The code builds backward novelty, forward novelty and anticipation from PatentSBERTa embeddings of US patent abstracts, compares filing and grant clocks and five specifications, contrasts the measure with published text indicators, and tests for structural breaks by technology domain. The patent-level data are deposited separately (doi:10.5281/zenodo.25607422).</p>",
+  "creators": [
+    {"name": "Pinto, Pablo E.", "affiliation": "Universidad Santo Tomás, Chile", "orcid": "0000-0001-9818-2700"},
+    {"name": "Honores-Marín, Guillermo", "affiliation": "Universidad Católica del Norte, Chile", "orcid": "0009-0006-3745-2379"}
+  ],
+  "license": "MIT",
+  "keywords": ["patent indicators", "semantic novelty", "text embeddings", "patent dating", "structural breaks", "key enabling technologies", "PatentSBERTa", "USPTO"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25607422", "relation": "isSupplementedBy", "resource_type": "dataset", "scheme": "doi"}
+  ],
+  "language": "eng"
+}

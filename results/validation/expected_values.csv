@@ -1,0 +1,61 @@
+item,domain,run,reported,recomputed,tolerance,source,script,status
+table3_pairs,green,baseline,431704,431704.0,0.0,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_backward,green,baseline,0.982,0.9821650523215992,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_forward,green,baseline,0.986,0.9855236261630368,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta,green,baseline,0.699,0.6987894909204803,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta_centered,green,baseline,0.704,0.7040667628874141,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_sign_flip,green,baseline,23.5,23.5151863313752,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_top10_retained,green,baseline,52.2,52.218414227491664,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_jaccard_top10,green,baseline,0.353,0.3533485850387038,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pairs,biotech,baseline,177374,177374.0,0.0,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_backward,biotech,baseline,0.993,0.9929713656127112,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_forward,biotech,baseline,0.995,0.9947690565498398,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta,biotech,baseline,0.685,0.6852927164458562,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta_centered,biotech,baseline,0.683,0.6825941546443947,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_sign_flip,biotech,baseline,25.4,25.403384938040524,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_top10_retained,biotech,baseline,54.4,54.4389364578639,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_jaccard_top10,biotech,baseline,0.374,0.374008282054259,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pairs,ket,baseline,648224,648224.0,0.0,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_backward,ket,baseline,0.995,0.9953905709269278,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_forward,ket,baseline,0.996,0.9958698676596368,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta,ket,baseline,0.679,0.6785728606658736,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_spearman_delta_centered,ket,baseline,0.674,0.6742450441513976,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_sign_flip,ket,baseline,25.7,25.73925062941205,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_pct_top10_retained,ket,baseline,52.3,52.34599130086066,0.05,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table3_jaccard_top10,ket,baseline,0.355,0.3545179149691841,0.0005,Manuscript Table 3; results/comparacion_relojes.csv,03_comparar_cuatro_metricas_v6.py; 21_verificacion_independiente.py,verified
+table4_corr_bf,green,baseline,0.951,0.9505931809101972,0.0005,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_varDN_over_sum,green,baseline,4.9,4.949203508303501,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_back,green,baseline,3.7,3.705856859220315,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_fwd,green,baseline,2.9,2.947218537274754,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_dn,green,baseline,59,59.1771651561699,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_back_share,green,baseline,56,56.36117994741289,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_corr_bf,biotech,baseline,0.966,0.9661197286247316,0.0005,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_varDN_over_sum,biotech,baseline,3.4,3.4249473007648725,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_back,biotech,baseline,1.5,1.5131243367281808,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_fwd,biotech,baseline,1.2,1.1778421413261702,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_dn,biotech,baseline,39,39.14090294473316,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_back_share,biotech,baseline,55,54.86436194717778,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_corr_bf,ket,baseline,0.989,0.9886265235358452,0.0005,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_varDN_over_sum,ket,baseline,1.2,1.1641769799525248,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_back,ket,baseline,0.8,0.8216650505949556,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_fwd,ket,baseline,0.7,0.7287735351005492,0.05,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_shift_dn,ket,baseline,60,60.433992072069024,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+table4_back_share,ket,baseline,52,51.833430604911335,0.5,Manuscript Table 4; results/paso21/descomposicion_tabla3.csv,21_verificacion_independiente.py,verified
+pairs_filing_clock_1985_2013,all,baseline,1262231,1262231,0.0,"Manuscript Table 2, Figure 1b",02_novedad_bidireccional_fecha_exacta_v4.py,verified
+pairs_grant_clock_1985_2020,all,baseline,1706660,1706660,0.0,"Manuscript Table 2, Figure 1b",02_novedad_bidireccional_fecha_exacta_v4.py,verified
+pairs_both_clocks_1985_2013,all,baseline,1257302,1257302,0.0,"Manuscript Table 2, Figure 1b",02_novedad_bidireccional_fecha_exacta_v4.py,verified
+file_rows,all,baseline,,1304456,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_unique_patents,all,baseline,,1125874,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_sha256_uncompressed,all,baseline,,ff2f736ffea7c18e98989be70552599700afd52b4a5cac98006cee99b721d258,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_rows,all,w3_k50,,1563188,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_unique_patents,all,w3_k50,,1342357,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_sha256_uncompressed,all,w3_k50,,971ac4b9fc6ad34d46e4dfb1fb2ce95daac7d4228d9cdc5df409d1d1b5e3f3ae,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_rows,all,w7_k50,,1075348,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_unique_patents,all,w7_k50,,933567,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_sha256_uncompressed,all,w7_k50,,8541c99b88b13137222046387a79b850ebc314322de473dd2474762d77334e1d,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_rows,all,w5_k10,,1304456,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_unique_patents,all,w5_k10,,1125874,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_sha256_uncompressed,all,w5_k10,,8bf4a8c0b6b25740e4654a0e83a567ac79b72456a2bd2f5f86af71b5da26c992,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_rows,all,w5_k100,,1304456,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_unique_patents,all,w5_k100,,1125874,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference
+file_sha256_uncompressed,all,w5_k100,,638703fcd48456927b8fbbffba9c4f2ed1fbb5bfc79380dac04a53c081ad8c0e,0.0,patentes_cuatro_metricas.csv of the run,02 / 02s,reference

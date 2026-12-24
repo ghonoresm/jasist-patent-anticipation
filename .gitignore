@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Launcher and local outputs
+output/
+figuras/
+figuras_revision/
+verificacion_independiente/
+JASIST_PUBLICATION/
+*.log
+
+# Large or external data: patent-level files live in Zenodo, external sources are not redistributed
+data/*
+!data/README.md
+*.npz
+*.parquet
+*.csv.gz
+patentes_cuatro_metricas.csv
+patentes_pareadas_*.csv
+patentes_ket.csv
+patent_text_measures.zip
+PatentSimilarityImportanceBreakthrough_forPost2022.csv.zip
+
+# Credentials and local settings
+.env
+*.key
+*.pem
+credentials*.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

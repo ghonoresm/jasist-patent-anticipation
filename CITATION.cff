@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this software and the dataset you used. The accompanying manuscript is unpublished."
+title: "jasist-patent-anticipation: Replication code for measuring patent anticipation"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ghonoresm/jasist-patent-anticipation"
+authors:
+  - family-names: Pinto
+    given-names: Pablo E.
+    affiliation: "Universidad Santo Tomás, Chile"
+    orcid: "https://orcid.org/0000-0001-9818-2700"
+  - family-names: Honores-Marín
+    given-names: Guillermo
+    affiliation: "Universidad Católica del Norte, Chile"
+    orcid: "https://orcid.org/0009-0006-3745-2379"
+keywords:
+  - patent indicators
+  - semantic novelty
+  - text embeddings
+  - patent dating
+  - structural breaks
+  - key enabling technologies
+references:
+  - type: dataset
+    title: "Bidirectional Semantic Novelty and Patent Anticipation: USPTO Patent-Level Data across Green Technologies, Biotechnology and Key Enabling Technologies"
+    version: 1.0.0
+    doi: 10.5281/zenodo.25607422
+    authors:
+      - family-names: Pinto
+        given-names: Pablo E.
+      - family-names: Honores-Marín
+        given-names: Guillermo

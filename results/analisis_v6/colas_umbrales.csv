@@ -1,0 +1,7 @@
+﻿domain,date_basis,ref_from,ref_to,left_tail_cut_p05,right_tail_cut_p95
+biotech,filing,1985,2005,-0.01872837,0.02600361
+green,filing,1985,2005,-0.02326101,0.02802480
+ket,filing,1985,2005,-0.01617789,0.01884800
+biotech,granted,1985,2005,-0.01981418,0.02766795
+green,granted,1985,2005,-0.02453673,0.02807304
+ket,granted,1985,2005,-0.01733698,0.01880388

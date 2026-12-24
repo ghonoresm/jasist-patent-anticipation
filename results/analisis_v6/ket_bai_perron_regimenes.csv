@@ -1,0 +1,63 @@
+﻿ket_category,date_basis,stat,trimming,regime,from_cohort,to_cohort,n_cohorts,regime_level
+Advanced Manufacturing Technologies,filing,median,0.15000000,1,1985,1990,6,-0.00002432
+Advanced Manufacturing Technologies,filing,median,0.15000000,2,1991,1998,8,0.00560557
+Advanced Manufacturing Technologies,filing,median,0.15000000,3,1999,2008,10,0.00012248
+Advanced Manufacturing Technologies,filing,median,0.15000000,4,2009,2013,5,-0.00218213
+Advanced Manufacturing Technologies,filing,mean,0.15000000,1,1985,1989,5,0.00054370
+Advanced Manufacturing Technologies,filing,mean,0.15000000,2,1990,1998,9,0.00560209
+Advanced Manufacturing Technologies,filing,mean,0.15000000,3,1999,2008,10,0.00023487
+Advanced Manufacturing Technologies,filing,mean,0.15000000,4,2009,2013,5,-0.00207649
+Advanced materials,filing,median,0.15000000,1,1985,1990,6,-0.00245838
+Advanced materials,filing,median,0.15000000,2,1991,2004,14,-0.00644333
+Advanced materials,filing,median,0.15000000,3,2005,2013,9,-0.00115005
+Advanced materials,filing,mean,0.15000000,1,1985,1990,6,-0.00238733
+Advanced materials,filing,mean,0.15000000,2,1991,2004,14,-0.00679588
+Advanced materials,filing,mean,0.15000000,3,2005,2013,9,-0.00087050
+Industrial biotechnology,filing,median,0.15000000,1,1985,1999,15,-0.00113795
+Industrial biotechnology,filing,median,0.15000000,2,2000,2004,5,-0.00416742
+Industrial biotechnology,filing,median,0.15000000,3,2005,2013,9,0.00047863
+Industrial biotechnology,filing,mean,0.15000000,1,1985,2013,29,-0.00089452
+Micro- and nanoelectronics,filing,median,0.15000000,1,1985,1989,5,0.00761710
+Micro- and nanoelectronics,filing,median,0.15000000,2,1990,1997,8,0.01050049
+Micro- and nanoelectronics,filing,median,0.15000000,3,1998,2007,10,0.00313227
+Micro- and nanoelectronics,filing,median,0.15000000,4,2008,2013,6,-0.00174821
+Micro- and nanoelectronics,filing,mean,0.15000000,1,1985,1989,5,0.00844730
+Micro- and nanoelectronics,filing,mean,0.15000000,2,1990,1997,8,0.01058253
+Micro- and nanoelectronics,filing,mean,0.15000000,3,1998,2007,10,0.00348301
+Micro- and nanoelectronics,filing,mean,0.15000000,4,2008,2013,6,-0.00118880
+Nanotechnology,filing,median,0.15000000,1,2003,2009,7,0.00153280
+Nanotechnology,filing,median,0.15000000,2,2010,2013,4,-0.00192882
+Nanotechnology,filing,mean,0.15000000,1,2003,2009,7,0.00198457
+Nanotechnology,filing,mean,0.15000000,2,2010,2013,4,-0.00179950
+Photonics,filing,median,0.15000000,1,1985,2013,29,0.00182645
+Photonics,filing,mean,0.15000000,1,1985,1988,4,0.00508444
+Photonics,filing,mean,0.15000000,2,1989,1995,7,-0.00283872
+Photonics,filing,mean,0.15000000,3,1996,2013,18,0.00357856
+Advanced Manufacturing Technologies,granted,median,0.15000000,1,1985,1992,8,0.00012514
+Advanced Manufacturing Technologies,granted,median,0.15000000,2,1993,2001,9,0.00584038
+Advanced Manufacturing Technologies,granted,median,0.15000000,3,2002,2019,18,-0.00080195
+Advanced materials,granted,median,0.15000000,1,1985,1993,9,-0.00242963
+Advanced materials,granted,median,0.15000000,2,1994,2006,13,-0.00769088
+Advanced materials,granted,median,0.15000000,3,2007,2019,13,-0.00086215
+Industrial biotechnology,granted,median,0.15000000,1,1985,2019,35,-0.00132724
+Micro- and nanoelectronics,granted,median,0.15000000,1,1985,2001,17,0.00893392
+Micro- and nanoelectronics,granted,median,0.15000000,2,2002,2011,10,0.00244851
+Micro- and nanoelectronics,granted,median,0.15000000,3,2012,2019,8,-0.00179172
+Nanotechnology,granted,median,0.15000000,1,2008,2011,4,0.00291103
+Nanotechnology,granted,median,0.15000000,2,2012,2019,8,-0.00221333
+Photonics,granted,median,0.15000000,1,1985,1989,5,0.00835776
+Photonics,granted,median,0.15000000,2,1990,1999,10,-0.00266411
+Photonics,granted,median,0.15000000,3,2000,2005,6,0.00712619
+Photonics,granted,median,0.15000000,4,2006,2019,14,0.00162880
+KET aggregate,filing,median_observed,0.15000000,1,1985,1994,10,-0.00017342
+KET aggregate,filing,median_observed,0.15000000,2,1995,1998,4,0.00227587
+KET aggregate,filing,median_observed,0.15000000,3,1999,2008,10,0.00092908
+KET aggregate,filing,median_observed,0.15000000,4,2009,2013,5,-0.00088111
+KET aggregate,filing,median_fixed_composition,0.15000000,1,1985,1999,15,0.00140896
+KET aggregate,filing,median_fixed_composition,0.15000000,2,2000,2013,14,-0.00010012
+KET aggregate,filing,mean_observed,0.15000000,1,1985,2009,25,0.00102989
+KET aggregate,filing,mean_observed,0.15000000,2,2010,2013,4,-0.00067919
+KET aggregate,filing,mean_fixed_composition,0.15000000,1,1985,1998,14,0.00199118
+KET aggregate,filing,mean_fixed_composition,0.15000000,2,1999,2003,5,-0.00029531
+KET aggregate,filing,mean_fixed_composition,0.15000000,3,2004,2008,5,0.00144108
+KET aggregate,filing,mean_fixed_composition,0.15000000,4,2009,2013,5,-0.00047725

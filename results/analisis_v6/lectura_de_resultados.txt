@@ -1,0 +1,76 @@
+﻿Corrida: <PATENTS_ROOT>\resultados_novedad_fecha_exacta\v4_ambas_todos_k50_m1000_r5_s20261130_utility_dup0.95__granted-inicio_fin__filing-1976-01-01_2018-12-31
+Hay columnas de exclusión de vecinos (formato v3 o posterior): sí.
+Tipos de documento conservados: utility (ver tipos_documento.csv).
+Dominios con puntajes: green, biotech, ket.
+KET es la unión de las categorías IPC. Cada dominio usa su propio stock. Un patent_id puede repetirse entre dominios.
+Rango principal filing: 1985-2013. Motivo: min(último año de concesión completo 2024 [biotech 2024, green 2024, ket 2024] − p95 rezago 6.64 = 2017; última cohorte con ventana futura completa 2013).
+Granted: 1985-2020.
+Δ = novedad hacia atrás − novedad hacia adelante = similitud futura − similitud pasada.
+Estadístico principal: mediana por cohorte. La media se reporta como sensibilidad: es sensible a las colas.
+Colas: Δ bajo el p5 o sobre el p95 del período 1985-2005 de cada dominio y reloj.
+Bai-Perron: cambio en la media de la serie anual, q = 1. Recorte 0,15: valores críticos de Bai y Perron (2003)
+  y procedimiento secuencial al 5 %. Otros recortes: número de quiebres por BIC. En ambos casos se reportan
+  quiebres solo si el bootstrap AR(1) rechaza UDmax al 5 % (series de 25-40 cohortes con autocorrelación).
+Avalancha GATT: solicitudes del 1-ene al 8-jun-1995 (antes del plazo de 20 años desde la solicitud). La
+  muestra 'excluding pre-GATT rush' las saca antes de calcular la serie.
+Interacción: OLS con Δ original y winsorizado al 1 %/99 % por dominio.
+  Biotech vs Green agrupa por dominio-año. Las comparaciones KET usan cohortes comunes y agrupan por año.
+Solapamiento: los cambios pareados de Δ comparan la misma patente con distintos stocks de vecinos.
+Anticipación ajustada: residuo estandarizado de −N adelante sobre N atrás dentro de dominio-cohorte.
+Interacciones (v5): si los dos dominios comparten patentes (Biotech-Green, y todo contraste con KET),
+  se agrupa por cohorte; n_shared_patents informa cuántas comparten.
+KET por categoría: patentes_ket.csv. Una patente en k categorías cuenta en cada una con peso 1/k en
+  composición y medias agregadas. 'Composición fija' usa los shares promedio del rango; si los quiebres
+  del agregado persisten con composición fija, no se deben a cambios en el peso de las categorías.
+  Shift-share: cambio de la media (winsorizada 1/99) entre regímenes = dentro de categorías + composición.
+  v6: inicios por categoría {'Nanotechnology': 1997}; Bai-Perron por categoría desde que todas
+  las cohortes tienen n >= 30; composición fija sin categorías-cohorte con n < 30.
+  La mediana con composición fija es descriptiva: un pico de 3-4 cohortes queda cerca del segmento
+  mínimo (h = 4) y Bai-Perron no lo aísla. 'sin fecha' = bootstrap rechaza, pero no se elige quiebre.
+
+Quiebres reportados (muestra principal, recorte 0,15):
+  green    filing   median          quiebres: 2001 (bootstrap p UDmax = 0.000)
+  green    filing   mean            quiebres: ninguno (bootstrap p UDmax = 0.129)
+  green    filing   trim10          quiebres: 2001 (bootstrap p UDmax = 0.000)
+  green    filing   pct_left_tail   quiebres: 1989|2003 (bootstrap p UDmax = 0.001)
+  green    filing   pct_right_tail  quiebres: ninguno (bootstrap p UDmax = 0.047)
+  biotech  filing   median          quiebres: 1992|2001 (bootstrap p UDmax = 0.000)
+  biotech  filing   mean            quiebres: 1993|2000|2010 (bootstrap p UDmax = 0.000)
+  biotech  filing   trim10          quiebres: 1993|2001 (bootstrap p UDmax = 0.000)
+  biotech  filing   pct_left_tail   quiebres: 1991|1995 (bootstrap p UDmax = 0.013)
+  biotech  filing   pct_right_tail  quiebres: 2010 (bootstrap p UDmax = 0.000)
+  ket      filing   median          quiebres: 1995|1999|2009 (bootstrap p UDmax = 0.003)
+  ket      filing   mean            quiebres: 2010 (bootstrap p UDmax = 0.006)
+  ket      filing   trim10          quiebres: 2010 (bootstrap p UDmax = 0.002)
+  ket      filing   pct_left_tail   quiebres: 1993|1998|2004 (bootstrap p UDmax = 0.001)
+  ket      filing   pct_right_tail  quiebres: 2007 (bootstrap p UDmax = 0.000)
+  green    granted  median          quiebres: 1998|2005|2010 (bootstrap p UDmax = 0.000)
+  green    granted  mean            quiebres: 1996 (bootstrap p UDmax = 0.028)
+  biotech  granted  median          quiebres: 1996|2004 (bootstrap p UDmax = 0.000)
+  biotech  granted  mean            quiebres: 1996|2008|2014 (bootstrap p UDmax = 0.000)
+  ket      granted  median          quiebres: ninguno (bootstrap p UDmax = 0.528)
+  ket      granted  mean            quiebres: ninguno (bootstrap p UDmax = 0.880)
+
+KET por categoría y agregado con composición fija (filing, recorte 0,15):
+  Advanced Manufacturing Technologies  filing   median                     quiebres: 1991|1999|2009 (p = 0.000; desde 1985)
+  Advanced Manufacturing Technologies  filing   mean                       quiebres: 1990|1999|2009 (p = 0.000; desde 1985)
+  Advanced materials                   filing   median                     quiebres: 1991|2005 (p = 0.000; desde 1985)
+  Advanced materials                   filing   mean                       quiebres: 1991|2005 (p = 0.000; desde 1985)
+  Industrial biotechnology             filing   median                     quiebres: 2000|2005 (p = 0.005; desde 1985)
+  Industrial biotechnology             filing   mean                       quiebres: sin fecha (p = 0.002; desde 1985)
+  Micro- and nanoelectronics           filing   median                     quiebres: 1990|1998|2008 (p = 0.000; desde 1985)
+  Micro- and nanoelectronics           filing   mean                       quiebres: 1990|1998|2008 (p = 0.000; desde 1985)
+  Nanotechnology                       filing   median                     quiebres: 2010 (p = 0.001; desde 2003)
+  Nanotechnology                       filing   mean                       quiebres: 2010 (p = 0.000; desde 2003)
+  Photonics                            filing   median                     quiebres: sin fecha (p = 0.000; desde 1985)
+  Photonics                            filing   mean                       quiebres: 1989|1996 (p = 0.004; desde 1985)
+  Advanced Manufacturing Technologies  granted  median                     quiebres: 1993|2002 (p = 0.014; desde 1985)
+  Advanced materials                   granted  median                     quiebres: 1994|2007 (p = 0.005; desde 1985)
+  Industrial biotechnology             granted  median                     quiebres: ninguno (p = 0.148; desde 1985)
+  Micro- and nanoelectronics           granted  median                     quiebres: 2002|2012 (p = 0.000; desde 1985)
+  Nanotechnology                       granted  median                     quiebres: 2012 (p = 0.002; desde 2008)
+  Photonics                            granted  median                     quiebres: 1990|2000|2006 (p = 0.000; desde 1985)
+  KET aggregate                        filing   median_observed            quiebres: 1995|1999|2009 (p = 0.003; desde 1985)
+  KET aggregate                        filing   median_fixed_composition   quiebres: 2000 (p = 0.000; desde 1985)
+  KET aggregate                        filing   mean_observed              quiebres: 2010 (p = 0.013; desde 1985)
+  KET aggregate                        filing   mean_fixed_composition     quiebres: 1999|2004|2009 (p = 0.000; desde 1985)

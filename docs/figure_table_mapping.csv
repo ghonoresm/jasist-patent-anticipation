@@ -1,0 +1,34 @@
+item,type,scripts,launcher_group,input_files,github_location,zenodo_location,output_file,manuscript_reference
+Figure 1,figure,26_figuras_1_2.py,default; --respaldo,none,,,jasist_figure_1_measure.png,Sections 3.1-3.2
+Figure 2,figure,26_figuras_1_2.py,default; --respaldo,none,,,jasist_figure_2_quadrants.png,Section 3.2
+Figure 3,figure,24_figura_reloj.py,--todas,patentes_cuatro_metricas.csv (base run),,patent_level/baseline/patentes_cuatro_metricas.csv.gz,jasist_figure_3_clock.png,Section 4.1
+Figure 4,figure,21_verificacion_independiente.py; 22_figuras_revision.py,--respaldo,sens_recalculo.csv; sens_totales.csv; descomposicion_varianza.csv; externo_comun.csv,results/paso21,aggregated_results/paso21,jasist_figure_4_sensitivity.png,Section 4.2
+Figure 5,figure,03; 21; 25_figuras_quiebres_ket.py,--respaldo,cohortes_estadisticos.csv; bai_perron_regimenes.csv; quiebres_por_spec.csv,results/analisis_v6; results/paso21,aggregated_results,jasist_figure_5_breaks.png,Section 4.3
+Figure 6,figure,03; 25_figuras_quiebres_ket.py,--respaldo,ket_composicion_fija.csv; ket_series_por_categoria.csv; ket_shift_share.csv,results/analisis_v6,aggregated_results/analisis_v6,jasist_figure_6_ket.png,Section 4.4
+Figure B1,figure,03; 08_figuras_paper.py --filing,--todas,patentes_pareadas_filing_todos_k50.csv,,replication_inputs/baseline_run/filing,B1_03_gatt_rush.png,Section 4.3
+Figure B2,figure,03; 08_figuras_paper.py,--respaldo,ket_series_por_categoria.csv,results/analisis_v6,aggregated_results/analisis_v6,B2_09_ket_composition.png,Section 4.4
+Figure B3,figure,03; 08_figuras_paper.py,--respaldo,ket_series_por_categoria.csv; ket_bai_perron_regimenes.csv,results/analisis_v6,aggregated_results/analisis_v6,B3_08_ket_categories.png,Section 4.4
+Figure B4,figure,03; 08_figuras_paper.py,--respaldo,interaccion_post.csv,results/analisis_v6,aggregated_results/analisis_v6,B4_05_interaction_biotech_vs_green.png,Section 4.3
+Figure B5,figure,03; 08_figuras_paper.py,--respaldo,interaccion_post.csv,results/analisis_v6,aggregated_results/analisis_v6,B5_06_interaction_ket_vs_green.png,Section 4.3
+Figure B6,figure,03; 08_figuras_paper.py,--respaldo,interaccion_post.csv,results/analisis_v6,aggregated_results/analisis_v6,B6_07_interaction_ket_vs_biotech.png,Section 4.3
+Figure B7,figure,04; 08_figuras_paper.py --corridas-cohortes,--respaldo,corridas_cohortes.csv,results/corridas_cohortes.csv,aggregated_results/corridas_cohortes.csv,B7_A_runs_comparison.png,Section 4.4
+Figure B8,figure,03; 08_figuras_paper.py,--respaldo,cohortes_estadisticos.csv,results/analisis_v6,aggregated_results/analisis_v6,B8_02_tails.png,Section 4.3
+Figure B9,figure,21; 22_figuras_revision.py,--respaldo,externo_comun.csv; externo_cobertura_anual.csv,results/paso21,aggregated_results/paso21,jasist_figure_B9_external.png,Section 4.2
+Figure B10,figure,jasist.py; 23_figura_resumen_JASIST.py,--respaldo,analisis_v6; relojes_pareados.csv,results/analisis_v6; results/externos,aggregated_results,jasist_figure_B10_overview.png,Section 4
+Figure B11,figure,25_figuras_quiebres_ket.py,--respaldo,cohortes_estadisticos.csv; interaccion_post.csv,results/analisis_v6,aggregated_results/analisis_v6,jasist_figure_B11_domain_differences.png,Section 4.3
+Figure B12,figure,figuras_1_2_jasist.py,--respaldo,none (counts from Tables 2 and C4 written in the script),,,jasist_figure_B12_pipeline.png (written as jasist_figure_1_pipeline.png),Appendix C
+Table 2,table,02_novedad_bidireccional_fecha_exacta_v4.py,,cruce_fechas.csv; exclusion_tipos.csv; cobertura_*.csv,,replication_inputs/baseline_run,,Section 3.1
+Table 3,table,03_comparar_cuatro_metricas_v6.py; jasist.py; 21,,comparacion_relojes.csv; relojes_pareados.csv,results/comparacion_relojes.csv; results/externos/relojes_pareados.csv,aggregated_results,,Section 4.1
+Table 4,table,21_verificacion_independiente.py,,descomposicion_tabla3.csv,results/paso21,aggregated_results/paso21,,Section 4.1
+Table 5,table,21_verificacion_independiente.py,,sens_recalculo.csv; sens_totales.csv,results/paso21,aggregated_results/paso21,,Section 4.2
+Table 6,table,03_comparar_cuatro_metricas_v6.py,,bai_perron_regimenes.csv; bai_perron_resumen.csv,results/analisis_v6,aggregated_results/analisis_v6,,Section 4.3
+Table 7,table,03_comparar_cuatro_metricas_v6.py,,ket_shift_share.csv,results/analisis_v6,aggregated_results/analisis_v6,,Section 4.4
+Table 8,table,none (synthesis of Tables 3 to 7),,,,,,Section 4.4
+Table B1,table,03_comparar_cuatro_metricas_v6.py,,interaccion_post.csv,results/analisis_v6,aggregated_results/analisis_v6,,Appendix B
+Table B2,table,03_comparar_cuatro_metricas_v6.py,,ket_bai_perron_regimenes.csv,results/analisis_v6,aggregated_results/analisis_v6,,Appendix B
+Table B3,table,contraste_kelly.py,,contraste_kelly.csv,results/contraste_kelly.csv,aggregated_results/contraste_kelly.csv,,Appendix B
+Table B4,table,15_cruce.py; externos.py; 16; 21,,externo_arts.csv; externo_kpst.csv,results/paso21; results/externos,aggregated_results,,Appendix B
+Table B5,table,17_muestra_comun.py; 21,,externo_comun.csv; externo_comun_pooled.csv,results/paso21,aggregated_results/paso21,,Appendix B
+Table B6,table,sensibilidad.py; 19; 21,,sens_recalculo.csv; sens_totales.csv,results/paso21; results/sensibilidad,aggregated_results,,Appendix B
+Table B7,table,21_verificacion_independiente.py,,descomposicion_varianza.csv,results/paso21,aggregated_results/paso21,,Appendix B
+Table B8,table,21_verificacion_independiente.py,,quiebres_por_spec.csv; rezago_por_spec.csv,results/paso21,aggregated_results/paso21,,Appendix B

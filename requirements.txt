@@ -1,0 +1,6 @@
+# All levels. Python 3.10 or later. R 4.x with data.table is needed for step 0a only.
+-r requirements_figures.txt
+openpyxl>=3.1          # Excel report of verificar_repositorios.py (optional)
+faiss-cpu              # imported by pt_3_emb.py (step 0b)
+sentence-transformers==5.1.2   # step 0b, AI-Growth-Lab/PatentSBERTa, revision 3ff1d553
+torch                  # step 0b

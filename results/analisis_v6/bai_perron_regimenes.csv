@@ -1,0 +1,126 @@
+﻿domain,date_basis,sample,stat,trimming,regime,from_cohort,to_cohort,n_cohorts,regime_level
+green,filing,main,median,0.15000000,1,1985,2000,16,-0.00250752
+green,filing,main,median,0.15000000,2,2001,2013,13,0.00066435
+green,filing,main,median,0.20000000,1,1985,1989,5,-0.00190270
+green,filing,main,median,0.20000000,2,1990,1994,5,-0.00398477
+green,filing,main,median,0.20000000,3,1995,2000,6,-0.00178048
+green,filing,main,median,0.20000000,4,2001,2013,13,0.00066435
+green,filing,main,mean,0.15000000,1,1985,2013,29,-0.00020756
+green,filing,main,mean,0.20000000,1,1985,2013,29,-0.00020756
+green,filing,main,trim10,0.15000000,1,1985,2000,16,-0.00187249
+green,filing,main,trim10,0.15000000,2,2001,2013,13,0.00083218
+green,filing,main,trim10,0.20000000,1,1985,1993,9,-0.00246252
+green,filing,main,trim10,0.20000000,2,1994,2000,7,-0.00111389
+green,filing,main,trim10,0.20000000,3,2001,2013,13,0.00083218
+green,filing,main,pct_left_tail,0.15000000,1,1985,1988,4,3.08262155
+green,filing,main,pct_left_tail,0.15000000,2,1989,2002,14,6.33837512
+green,filing,main,pct_left_tail,0.15000000,3,2003,2013,11,3.12241599
+green,filing,main,pct_left_tail,0.20000000,1,1985,1989,5,3.52754040
+green,filing,main,pct_left_tail,0.20000000,2,1990,1994,5,7.79759367
+green,filing,main,pct_left_tail,0.20000000,3,1995,2003,9,5.37929550
+green,filing,main,pct_left_tail,0.20000000,4,2004,2008,5,2.00416792
+green,filing,main,pct_left_tail,0.20000000,5,2009,2013,5,4.07082885
+green,filing,main,pct_right_tail,0.15000000,1,1985,2013,29,4.20138846
+green,filing,main,pct_right_tail,0.20000000,1,1985,1990,6,2.26055138
+green,filing,main,pct_right_tail,0.20000000,2,1991,1995,5,9.92097325
+green,filing,main,pct_right_tail,0.20000000,3,1996,2002,7,5.20394155
+green,filing,main,pct_right_tail,0.20000000,4,2003,2013,11,2.02222727
+biotech,filing,main,median,0.15000000,1,1985,1991,7,-0.00212424
+biotech,filing,main,median,0.15000000,2,1992,2000,9,0.00379739
+biotech,filing,main,median,0.15000000,3,2001,2013,13,-0.00182992
+biotech,filing,main,median,0.20000000,1,1985,1991,7,-0.00212424
+biotech,filing,main,median,0.20000000,2,1992,2000,9,0.00379739
+biotech,filing,main,median,0.20000000,3,2001,2013,13,-0.00182992
+biotech,filing,main,mean,0.15000000,1,1985,1992,8,-0.00143126
+biotech,filing,main,mean,0.15000000,2,1993,1999,7,0.00518736
+biotech,filing,main,mean,0.15000000,3,2000,2009,10,0.00062216
+biotech,filing,main,mean,0.15000000,4,2010,2013,4,-0.00327528
+biotech,filing,main,mean,0.20000000,1,1985,1992,8,-0.00143126
+biotech,filing,main,mean,0.20000000,2,1993,1999,7,0.00518736
+biotech,filing,main,mean,0.20000000,3,2000,2008,9,0.00073442
+biotech,filing,main,mean,0.20000000,4,2009,2013,5,-0.00269786
+biotech,filing,main,trim10,0.15000000,1,1985,1992,8,-0.00149855
+biotech,filing,main,trim10,0.15000000,2,1993,2000,8,0.00429864
+biotech,filing,main,trim10,0.15000000,3,2001,2013,13,-0.00181328
+biotech,filing,main,trim10,0.20000000,1,1985,1992,8,-0.00149855
+biotech,filing,main,trim10,0.20000000,2,1993,2000,8,0.00429864
+biotech,filing,main,trim10,0.20000000,3,2001,2013,13,-0.00181328
+biotech,filing,main,pct_left_tail,0.15000000,1,1985,1990,6,7.72059510
+biotech,filing,main,pct_left_tail,0.15000000,2,1991,1994,4,13.46038177
+biotech,filing,main,pct_left_tail,0.15000000,3,1995,2013,19,3.91453984
+biotech,filing,main,pct_left_tail,0.20000000,1,1985,1989,5,7.29110540
+biotech,filing,main,pct_left_tail,0.20000000,2,1990,1994,5,12.74191414
+biotech,filing,main,pct_left_tail,0.20000000,3,1995,2001,7,1.96475316
+biotech,filing,main,pct_left_tail,0.20000000,4,2002,2013,12,5.05191540
+biotech,filing,main,pct_right_tail,0.15000000,1,1985,2009,25,4.74815681
+biotech,filing,main,pct_right_tail,0.15000000,2,2010,2013,4,0.18639139
+biotech,filing,main,pct_right_tail,0.20000000,1,1985,1990,6,2.34064728
+biotech,filing,main,pct_right_tail,0.20000000,2,1991,1998,8,8.01167121
+biotech,filing,main,pct_right_tail,0.20000000,3,1999,2003,5,2.23455697
+biotech,filing,main,pct_right_tail,0.20000000,4,2004,2008,5,5.22457080
+biotech,filing,main,pct_right_tail,0.20000000,5,2009,2013,5,0.80331872
+ket,filing,main,median,0.15000000,1,1985,1994,10,-0.00017339
+ket,filing,main,median,0.15000000,2,1995,1998,4,0.00227576
+ket,filing,main,median,0.15000000,3,1999,2008,10,0.00092927
+ket,filing,main,median,0.15000000,4,2009,2013,5,-0.00088106
+ket,filing,main,median,0.20000000,1,1985,1989,5,0.00034122
+ket,filing,main,median,0.20000000,2,1990,1994,5,-0.00068799
+ket,filing,main,median,0.20000000,3,1995,1999,5,0.00206225
+ket,filing,main,median,0.20000000,4,2000,2008,9,0.00089828
+ket,filing,main,median,0.20000000,5,2009,2013,5,-0.00088106
+ket,filing,main,mean,0.15000000,1,1985,2009,25,0.00102989
+ket,filing,main,mean,0.15000000,2,2010,2013,4,-0.00067919
+ket,filing,main,mean,0.20000000,1,1985,1998,14,0.00102677
+ket,filing,main,mean,0.20000000,2,1999,2003,5,0.00026467
+ket,filing,main,mean,0.20000000,3,2004,2008,5,0.00195985
+ket,filing,main,mean,0.20000000,4,2009,2013,5,-0.00049336
+ket,filing,main,trim10,0.15000000,1,1985,2009,25,0.00085584
+ket,filing,main,trim10,0.15000000,2,2010,2013,4,-0.00095717
+ket,filing,main,trim10,0.20000000,1,1985,2013,29,0.00060577
+ket,filing,main,pct_left_tail,0.15000000,1,1985,1992,8,2.15427462
+ket,filing,main,pct_left_tail,0.15000000,2,1993,1997,5,7.91803992
+ket,filing,main,pct_left_tail,0.15000000,3,1998,2003,6,5.76150603
+ket,filing,main,pct_left_tail,0.15000000,4,2004,2013,10,1.78747545
+ket,filing,main,pct_left_tail,0.20000000,1,1985,1992,8,2.15427462
+ket,filing,main,pct_left_tail,0.20000000,2,1993,1997,5,7.91803992
+ket,filing,main,pct_left_tail,0.20000000,3,1998,2003,6,5.76150603
+ket,filing,main,pct_left_tail,0.20000000,4,2004,2013,10,1.78747545
+ket,filing,main,pct_right_tail,0.15000000,1,1985,2006,22,5.03355353
+ket,filing,main,pct_right_tail,0.15000000,2,2007,2013,7,2.05696708
+ket,filing,main,pct_right_tail,0.20000000,1,1985,1989,5,3.56277049
+ket,filing,main,pct_right_tail,0.20000000,2,1990,1997,8,6.99112787
+ket,filing,main,pct_right_tail,0.20000000,3,1998,2002,5,2.60284478
+ket,filing,main,pct_right_tail,0.20000000,4,2003,2007,5,5.47202232
+ket,filing,main,pct_right_tail,0.20000000,5,2008,2013,6,1.83662270
+green,filing,excluding pre-GATT rush,median,0.15000000,1,1985,2000,16,-0.00262265
+green,filing,excluding pre-GATT rush,median,0.15000000,2,2001,2013,13,0.00066435
+green,filing,excluding pre-GATT rush,mean,0.15000000,1,1985,1999,15,-0.00135254
+green,filing,excluding pre-GATT rush,mean,0.15000000,2,2000,2013,14,0.00083985
+biotech,filing,excluding pre-GATT rush,median,0.15000000,1,1985,1991,7,-0.00212424
+biotech,filing,excluding pre-GATT rush,median,0.15000000,2,1992,2000,9,0.00357643
+biotech,filing,excluding pre-GATT rush,median,0.15000000,3,2001,2013,13,-0.00182992
+biotech,filing,excluding pre-GATT rush,mean,0.15000000,1,1985,1992,8,-0.00143126
+biotech,filing,excluding pre-GATT rush,mean,0.15000000,2,1993,1999,7,0.00500369
+biotech,filing,excluding pre-GATT rush,mean,0.15000000,3,2000,2009,10,0.00062216
+biotech,filing,excluding pre-GATT rush,mean,0.15000000,4,2010,2013,4,-0.00327528
+ket,filing,excluding pre-GATT rush,median,0.15000000,1,1985,1994,10,-0.00017339
+ket,filing,excluding pre-GATT rush,median,0.15000000,2,1995,1998,4,0.00249476
+ket,filing,excluding pre-GATT rush,median,0.15000000,3,1999,2008,10,0.00092927
+ket,filing,excluding pre-GATT rush,median,0.15000000,4,2009,2013,5,-0.00088106
+ket,filing,excluding pre-GATT rush,mean,0.15000000,1,1985,2009,25,0.00104448
+ket,filing,excluding pre-GATT rush,mean,0.15000000,2,2010,2013,4,-0.00067919
+green,granted,main,median,0.15000000,1,1985,1997,13,-0.00297265
+green,granted,main,median,0.15000000,2,1998,2004,7,0.00042098
+green,granted,main,median,0.15000000,3,2005,2009,5,-0.00274844
+green,granted,main,median,0.15000000,4,2010,2020,11,0.00090435
+green,granted,main,mean,0.15000000,1,1985,1995,11,-0.00163082
+green,granted,main,mean,0.15000000,2,1996,2020,25,0.00032673
+biotech,granted,main,median,0.15000000,1,1985,1995,11,-0.00256738
+biotech,granted,main,median,0.15000000,2,1996,2003,8,0.00477013
+biotech,granted,main,median,0.15000000,3,2004,2019,16,-0.00151014
+biotech,granted,main,mean,0.15000000,1,1985,1995,11,-0.00167726
+biotech,granted,main,mean,0.15000000,2,1996,2007,12,0.00438566
+biotech,granted,main,mean,0.15000000,3,2008,2013,6,-0.00184936
+biotech,granted,main,mean,0.15000000,4,2014,2019,6,-0.00487645
+ket,granted,main,median,0.15000000,1,1985,2019,35,0.00058924
+ket,granted,main,mean,0.15000000,1,1985,2019,35,0.00085543
