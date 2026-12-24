@@ -5,7 +5,7 @@ Code, aggregated results and figures for the article **"Measuring Patent Anticip
 | | |
 |---|---|
 | Code (this repository) | https://github.com/ghonoresm/jasist-patent-anticipation, version 1.0.0, MIT license |
-| Software DOI | Pending archival of the GitHub release. Cite the versioned code below. |
+| Software DOI | https://doi.org/10.5281/zenodo.25612930 (version 1.0.0); all versions: https://doi.org/10.5281/zenodo.25612929 |
 | Patent-level data | https://doi.org/10.5281/zenodo.25607422, version 1.0.0, CC BY 4.0 |
 | Article | Unpublished manuscript. No publication DOI is listed for this version. |
 
@@ -311,7 +311,7 @@ Please cite the article and, when you use them, the data and the code:
 
 - Pinto, P. E., & Honores-Marín, G. (2026). Measuring patent anticipation: Filing and grant clocks, technology mix, and bidirectional semantic novelty. [Unpublished manuscript].
 - Pinto, P. E., & Honores-Marín, G. (2026). *Bidirectional semantic novelty and patent anticipation: USPTO patent-level data across green technologies, biotechnology and key enabling technologies* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25607422
-- Pinto, P. E., & Honores-Marín, G. (2026). *jasist-patent-anticipation: Replication code for measuring patent anticipation* (Version 1.0.0) [Computer software]. GitHub. https://github.com/ghonoresm/jasist-patent-anticipation
+- Pinto, P. E., & Honores-Marín, G. (2026). *jasist-patent-anticipation: Replication code for measuring patent anticipation* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25612930
 
 `CITATION.cff` holds the same information in machine-readable form.
 
